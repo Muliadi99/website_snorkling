@@ -1,0 +1,20 @@
+# File konfigurasi rahasia (PENTING!)
+config.php
+config/local.php
+.env
+
+# File sementara
+cache/
+logs/
+*.log
+*.tmp
+
+# File sistem
+.DS_Store
+Thumbs.db
+error_log
+
+# Backup
+*.sql
+*.zip
+backup/

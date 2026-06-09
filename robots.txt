@@ -1,0 +1,21 @@
+# ============================================
+# ROBOTS.TXT - LIN KIM GUIDE
+# Petunjuk untuk search engine crawler
+# ============================================
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /assets/uploads/
+Disallow: /config.php
+Disallow: /test-*.php
+
+# Sitemap location
+Sitemap: https://limkinguide.com/sitemap.xml
+
+# Crawl delay untuk mencegah overload
+Crawl-delay: 1
+
+# Host (opsional)
+Host: https://limkinguide.com
